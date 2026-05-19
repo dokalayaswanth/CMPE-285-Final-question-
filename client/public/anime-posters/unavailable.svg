@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Anime poster unavailable">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <rect x="80" y="180" width="240" height="280" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+  <text x="200" y="300" text-anchor="middle" font-size="48" fill="rgba(255,255,255,0.25)" font-family="Segoe UI,sans-serif">?</text>
+  <text x="200" y="520" text-anchor="middle" font-size="16" font-weight="600" fill="rgba(255,255,255,0.65)" font-family="Segoe UI,sans-serif">Anime poster unavailable</text>
+</svg>

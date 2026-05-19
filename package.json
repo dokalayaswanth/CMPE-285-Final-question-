@@ -1,0 +1,19 @@
+{
+  "name": "AniVote",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first swipe-to-vote app using real MyAnimeList anime via Jikan API",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "rebuild:native": "npm rebuild better-sqlite3 --prefix server",
+    "seed": "cd server && npm run seed",
+    "dev": "concurrently -n server,client -c blue,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "check:api": "node server/scripts/check-api.mjs",
+    "start": "npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

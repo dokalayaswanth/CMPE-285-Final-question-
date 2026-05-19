@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Outfit', system-ui, sans-serif;
+  --color-ink: #0f0618;
+  --color-panel: rgba(255, 255, 255, 0.08);
+  --color-yes: #22c55e;
+  --color-no: #ef4444;
+  --color-accent: #f472b6;
+  --color-accent-2: #818cf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: radial-gradient(circle at 20% 0%, #4c1d95 0%, transparent 45%),
+    radial-gradient(circle at 90% 10%, #be185d 0%, transparent 40%),
+    linear-gradient(160deg, #1a0b2e 0%, #0f172a 55%, #020617 100%);
+  color: #f8fafc;
+  -webkit-font-smoothing: antialiased;
+  touch-action: manipulation;
+}
+
+.app-shell {
+  height: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.scroll-panel {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+}
